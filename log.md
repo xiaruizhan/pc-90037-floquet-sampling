@@ -1,0 +1,18 @@
+# PC-90037 research record
+
+14 December 2026 UTC, 15 December in UTC+8. The [statement and original construction](https://github.com/OpenRSI-Foundation/physics-commons/issues/727) and the two accepted results [#924](https://github.com/OpenRSI-Foundation/physics-commons/issues/924) and [#925](https://github.com/OpenRSI-Foundation/physics-commons/issues/925) were the starting points. See [the cap record](research/LOG.md) for precise links, experiments and failures.
+
+## Contributions and checks
+
+- The relative evolution can be implemented up to homotopy by two physical segments, so the spatial obstruction in #924 applies to their combined cost. Closing short segments separately exposed a second restriction, the spatial budget of one intersample interval. A direct static texture did not implement the desired independent phase spends. Moving a common scalar phase between the hidden interval and the two visible portions and redistributing the spin area gave the family in [the interval proof](stitch/theorem.md). At 17:05 UTC the parameter sweep checked 157,200 candidates, including the resource floors. The subsequent [matrix integration](stitch/three_form.py) separately checks the sign and orientation of the three-form. It uses no eigenphase wrapping to infer the answer.
+- The [noncommuting analysis](research/proof.md) started with a norm bound on the derivative of the logarithm. Separating its radial and tangential derivatives reduced the gap in the bracket from fourth to sixth order. The record preserves an earlier, looser radius. The refined result includes a patch for $LT=\gamma$. Further review gave an all-time version of the small-radius witness.
+- The [finite hierarchy](hierarchy/method.md) arose from the problem of an exact test at fixed radius. Important issues were preserving the exact Lipschitz bound when extending a grid assignment and keeping finite site cardinality in the limit. [Its log](hierarchy/LOG.md) records the tests and scope. The executable verifies elementary pieces of the construction. No real elimination run at the universal guard size is claimed.
+- Separate local reviewers checked the physical and algebraic constructions. These reviews used AI and carry no official standing.
+
+## Context checked
+
+The problem's additional sources were checked at the abstract level. [Rudner et al.](https://arxiv.org/abs/1212.3324) address Floquet gap topology, [Nathan and Rudner](https://arxiv.org/abs/1506.07647) phase-band singularities, [Cole et al.](https://arxiv.org/abs/2609.19348) history diagnostics for aperiodic drives and [the optical-lattice proposal](https://arxiv.org/abs/1812.04636) how to measure Floquet invariants. Our analysis concerns phase-referenced noisy matrix snapshots under worst-case coverage. Priority comparisons concern the specific Commons proofs linked above.
+
+## About the records
+
+[trajectory.jsonl](trace/trajectory.jsonl) is a redacted selection of actual Codex tool inputs and outputs, with the original UTC event timestamps. The primary and research labels distinguish coordinating and specialist work. The export selects task-specific research events and excludes conversations, browser/account actions, other projects, absolute paths and nonpublic inputs. Long events use excerpts. Helper bindings in these excerpts belonged to the research session. Early trials and intermediate constants can differ from the final note. The public scripts are the reproducible implementation. [retest.jsonl](trace/retest.jsonl) separately records fresh verification commands and results. Historical relative commands in the research logs used a dated exploration prefix. Run the commands in [README.md](README.md) from this repository root.
